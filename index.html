@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Food Order</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fffaf5;
+        margin: 0;
+    }
+    header {
+        background-color: #ff9800;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        font-size: 24px;
+    }
+    .menu {
+        padding: 20px;
+    }
+    .item {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    .item h3 {
+        margin: 0;
+    }
+    .price {
+        color: #4caf50;
+        font-weight: bold;
+    }
+    button {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    nav {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #eee;
+        display: flex;
+        justify-content: space-around;
+        padding: 10px 0;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    ร้านอาหารอร่อยจัง 🍔
+</header>
+
+<div class="menu">
+    <div class="item">
+        <h3>ข้าวผัด</h3>
+        <p class="price">50 บาท</p>
+        <button onclick="order()">สั่งอาหาร</button>
+    </div>
+
+    <div class="item">
+        <h3>กะเพราไก่</h3>
+        <p class="price">60 บาท</p>
+        <button onclick="order()">สั่งอาหาร</button>
+    </div>
+</div>
+
+<nav>
+    <div>🏠 Home</div>
+    <div>🛒 Order</div>
+    <div>👤 Profile</div>
+</nav>
+
+<script>
+function order() {
+    alert("สั่งอาหารเรียบร้อยแล้ว!");
+}
+</script>
+
+</body>
+</html>
